@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+    font-family: 'Pixelify Sans', sans-serif;
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.start-screen {
+    background: url('kolam.gif') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.title-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #888;
+    font-size: 1.2rem;
+}
+
+.btn-start, .btn-go {
+    padding: 15px 40px;
+    font-size: 2rem;
+    background-color: #38761d;
+    color: white;
+    border: 3px solid white;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    text-decoration: none;
+}
+
+.btn-start:hover, .btn-go:hover {
+    background-color: #2b5b16;
+    transform: scale(1.1);
+}
+
+.screen {
+    display: none;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+#screen-1, #screen-2, #screen-3, #screen-4 {
+    background-image: url('langit.gif'); 
+}
+.dialog-box {
+    background: rgba(217, 217, 217, 0.8); /* Warna abu-abu transparan sesuai gambar */
+    padding: 30px 50px;
+    border-radius: 15px;
+    border: 4px solid #888;
+    text-align: center;
+    max-width: 80%;
+}
+
+.dialog-box p {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+#user-guess {
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+    text-align: center;
+    font-family: 'Pixelify Sans', sans-serif;
+    border: 4px solid #888;
+    border-radius: 10px;
+    background: #eee;
+    outline: none;
+}
+
+#user-guess::-webkit-inner-spin-button, 
+#user-guess::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+}
+
+.lives-text {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.btn-submit {
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    background-color: #38761d;
+    color: white;
+    border: 3px solid white;
+    border-radius: 50px;
+    cursor: pointer;
+    font-family: 'Pixelify Sans', sans-serif;
+    transition: transform 0.1s;
+}
+
+.btn-submit:active {
+    transform: scale(0.95);
+}
+
+#screen-play, #screen-result {
+    background-image: url('langit.gif');
+}
+
+#result-text {
+    font-size: 2.5rem;
+    text-shadow: #eee;
+}
